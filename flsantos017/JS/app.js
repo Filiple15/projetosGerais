@@ -201,3 +201,22 @@
   set(1); loop();
   fox.addEventListener('click', () => { next(); loop(); });
 })();
+
+/* ---------- Top Dev ---------- */
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const el = document.getElementById('troca');
+  const palavras = ['programa', 'joga', 'estuda', 'cria'];
+  let i = 0;
+  setInterval(() => {
+    i = (i + 1) % palavras.length;
+    el.textContent = palavras[i];
+    el.style.animation = 'none';
+    void el.offsetWidth;
+    el.style.animation = '';
+  }, 2800);
+  const olho = new IntersectionObserver((itens) => itens.forEach((it) => {
+    if (it.isIntersecting) { it.target.classList.add('visto'); olho.unobserve(it.target); }
+  }), { threshold: 0.08 });
+  document.querySelectorAll('#view-topdev .group').forEach((s) => { s.classList.add('surge'); olho.observe(s); });
+})();

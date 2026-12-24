@@ -38,7 +38,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap">
-  <link rel="stylesheet" href="./CSS/style.css">
+  <link rel="stylesheet" href="./CSS/style.css?v=2">
 </head>
 <body>
 
@@ -214,122 +214,63 @@
 
     <!-- ============ TELA 2: TOP DEV ============ -->
     <section class="view" id="view-topdev" data-view="topdev" aria-labelledby="topdev-title" hidden>
-      <a class="back" href="#/">
-        <svg class="icon icon--stroke" aria-hidden="true"><use href="#i-arrow-left"/></svg> Voltar
-      </a>
+      <a class="back" href="#/"><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-arrow-left"/></svg> Voltar</a>
 
-      <div class="td-hero">
-        <span class="feature__grid" aria-hidden="true"></span>
-        <p class="eyebrow eyebrow--light">Loja e marca • criada em 2026</p>
-        <h1 class="wordmark wordmark--xl" id="topdev-title" tabindex="-1" data-focus><span>Top</span><span>Dev</span></h1>
-        <p class="td-hero__text">Tecnologia, programação, games, setups, roupas e cultura geek. Produtos escolhidos pelo uso real, com informação clara.</p>
-        <div class="td-hero__actions">
-          <a class="btn btn--primary" href="https://topdev.shop/" target="_blank" rel="noopener noreferrer">
-            Visitar a loja
-            <svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
-          <a class="btn btn--ghost" data-offers href="#" target="_blank" rel="noopener noreferrer">
-            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-            Grupo de ofertas
-          </a>
+      <header class="profile">
+        <img class="profile__photo profile__photo--logo" src="./img/topdev.png" alt="Logo da Top Dev" width="132" height="132">
+        <h1 class="profile__name" id="topdev-title" tabindex="-1" data-focus>top <strong class="verde">dev</strong></h1>
+        <p class="td-frase">tecnologia para quem <strong class="troca" id="troca">programa</strong></p>
+        <p class="profile__bio">Produtos escolhidos pelo uso real, com informação clara.</p>
+        <div class="td-acoes">
+          <a class="btn btn--primary" href="https://topdev.shop/" target="_blank" rel="noopener noreferrer">Visitar a loja <svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="btn btn--ghost" href="https://wa.me/5518998191011" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> Conversar comigo</a>
         </div>
-      </div>
+      </header>
 
       <section class="group" aria-labelledby="td-links">
-        <h2 class="group__title" id="td-links">Onde encontrar a Top Dev</h2>
-        <div class="cards cards--2">
-          <a class="card card--featured" href="https://topdev.shop/" target="_blank" rel="noopener noreferrer">
-            <span class="card__icon tile tile--green" aria-hidden="true"><svg class="icon icon--stroke"><use href="#i-globe"/></svg></span>
-            <span class="card__body"><span class="card__title">Site oficial</span><span class="card__desc">topdev.shop</span></span>
-            <svg class="icon icon--stroke card__arrow" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
-          <a class="card" href="https://www.instagram.com/topdevshop/" target="_blank" rel="noopener noreferrer">
-            <span class="card__icon tile tile--instagram" aria-hidden="true"><svg class="icon"><use href="#i-instagram"/></svg></span>
-            <span class="card__body"><span class="card__title">Instagram</span><span class="card__desc">@topdevshop</span></span>
-            <svg class="icon icon--stroke card__arrow" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
-          <a class="card" href="https://wa.me/5518998191011" target="_blank" rel="noopener noreferrer">
-            <span class="card__icon tile tile--whatsapp" aria-hidden="true"><svg class="icon"><use href="#i-whatsapp"/></svg></span>
-            <span class="card__body"><span class="card__title">WhatsApp</span><span class="card__desc">Atendimento da loja</span></span>
-            <svg class="icon icon--stroke card__arrow" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
+        <h2 class="group__title" id="td-links">onde <strong>encontrar</strong></h2>
+        <a class="card"  href="https://topdev.shop/" target="_blank" rel="noopener noreferrer"><span class="card__icon" aria-hidden="true"><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-globe"/></svg></span><span class="card__body"><span class="card__title">Site oficial</span><span class="card__desc">topdev.shop</span></span><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
+        <div class="duo">
+          <a class="card"  href="https://www.instagram.com/topdevshop/" target="_blank" rel="noopener noreferrer"><span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></span><span class="card__body"><span class="card__title">Instagram</span><span class="card__desc">@topdevshop</span></span><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="card"  href="https://wa.me/5518998191011" target="_blank" rel="noopener noreferrer"><span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span class="card__body"><span class="card__title">WhatsApp</span><span class="card__desc">Atendimento da loja</span></span><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
         </div>
       </section>
 
       <section class="group" aria-labelledby="td-redes">
-        <h2 class="group__title" id="td-redes">Redes sociais</h2>
+        <h2 class="group__title" id="td-redes">redes <strong>sociais</strong></h2>
         <div class="cards cards--2">
-          <a class="card" href="https://www.youtube.com/@topdev-shop" target="_blank" rel="noopener noreferrer">
-            <span class="card__icon tile tile--youtube" aria-hidden="true"><svg class="icon"><use href="#i-youtube"/></svg></span>
-            <span class="card__body"><span class="card__title">YouTube</span><span class="card__desc">@topdev-shop</span></span>
-            <svg class="icon icon--stroke card__arrow" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
-          <a class="card" href="https://www.tiktok.com/@topdev.shop" target="_blank" rel="noopener noreferrer">
-            <span class="card__icon tile tile--tiktok" aria-hidden="true"><svg class="icon"><use href="#i-tiktok"/></svg></span>
-            <span class="card__body"><span class="card__title">TikTok</span><span class="card__desc">@topdev.shop</span></span>
-            <svg class="icon icon--stroke card__arrow" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
-          <a class="card" href="https://www.facebook.com/profile.php?id=61593828286500" target="_blank" rel="noopener noreferrer">
-            <span class="card__icon tile tile--facebook" aria-hidden="true"><svg class="icon"><use href="#i-facebook"/></svg></span>
-            <span class="card__body"><span class="card__title">Facebook</span><span class="card__desc">Página da Top Dev</span></span>
-            <svg class="icon icon--stroke card__arrow" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
-          <a class="card" href="https://br.pinterest.com/topdevshop/" target="_blank" rel="noopener noreferrer">
-            <span class="card__icon tile tile--pinterest" aria-hidden="true"><svg class="icon"><use href="#i-pinterest"/></svg></span>
-            <span class="card__body"><span class="card__title">Pinterest</span><span class="card__desc">@topdevshop</span></span>
-            <svg class="icon icon--stroke card__arrow" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
-          <a class="card card--wide" href="https://topdev.shop/blog/" target="_blank" rel="noopener noreferrer">
-            <span class="card__icon tile tile--ink" aria-hidden="true"><svg class="icon icon--stroke"><use href="#i-blog"/></svg></span>
-            <span class="card__body"><span class="card__title">Blog oficial</span><span class="card__desc">topdev.shop/blog</span></span>
-            <svg class="icon icon--stroke card__arrow" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
+          <a class="card"  href="https://www.youtube.com/@topdev-shop" target="_blank" rel="noopener noreferrer"><span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></span><span class="card__body"><span class="card__title">YouTube</span><span class="card__desc">@topdev-shop</span></span><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="card"  href="https://www.tiktok.com/@topdev.shop" target="_blank" rel="noopener noreferrer"><span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg></span><span class="card__body"><span class="card__title">TikTok</span><span class="card__desc">@topdev.shop</span></span><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="card"  href="https://www.facebook.com/profile.php?id=61593828286500" target="_blank" rel="noopener noreferrer"><span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></span><span class="card__body"><span class="card__title">Facebook</span><span class="card__desc">Página da Top Dev</span></span><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="card"  href="https://br.pinterest.com/topdevshop/" target="_blank" rel="noopener noreferrer"><span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-pinterest"/></svg></span><span class="card__body"><span class="card__title">Pinterest</span><span class="card__desc">@topdevshop</span></span><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="card card--wide"  href="https://topdev.shop/blog/" target="_blank" rel="noopener noreferrer"><span class="card__icon" aria-hidden="true"><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-blog"/></svg></span><span class="card__body"><span class="card__title">Blog oficial</span><span class="card__desc">topdev.shop/blog</span></span><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
         </div>
       </section>
 
       <section class="group" aria-labelledby="td-grupos">
-        <h2 class="group__title" id="td-grupos">Grupos Top Dev</h2>
+        <h2 class="group__title" id="td-grupos">grupos <strong>top dev</strong></h2>
         <div class="cards cards--2">
-          <a class="card" data-offers href="#" target="_blank" rel="noopener noreferrer">
-            <span class="card__icon tile tile--whatsapp" aria-hidden="true"><svg class="icon"><use href="#i-whatsapp"/></svg></span>
-            <span class="card__body"><span class="card__title">Grupo de ofertas</span><span class="card__desc">Ofertas exclusivas no WhatsApp</span></span>
-            <svg class="icon icon--stroke card__arrow" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
-          <a class="card" data-raffles href="#" target="_blank" rel="noopener noreferrer">
-            <span class="card__icon tile tile--whatsapp" aria-hidden="true"><svg class="icon"><use href="#i-whatsapp"/></svg></span>
-            <span class="card__body"><span class="card__title">Grupo de rifas</span><span class="card__desc">Rifas no WhatsApp</span></span>
-            <svg class="icon icon--stroke card__arrow" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
+          <a class="card" data-offers href="#" target="_blank" rel="noopener noreferrer"><span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span class="card__body"><span class="card__title">Grupo de ofertas</span><span class="card__desc">Ofertas exclusivas no WhatsApp</span></span><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="card" data-raffles href="#" target="_blank" rel="noopener noreferrer"><span class="card__icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span class="card__body"><span class="card__title">Grupo de rifas</span><span class="card__desc">Rifas no WhatsApp</span></span><svg class="icon icon--stroke" aria-hidden="true"><use href="#i-external"/></svg></a>
         </div>
       </section>
 
       <section class="group" aria-labelledby="td-cats">
-        <h2 class="group__title" id="td-cats">O que você encontra na loja</h2>
-        <ul class="chips">
-          <li>Teclados</li><li>Mouses</li><li>Mousepads</li><li>Headsets</li><li>Microfones</li>
-          <li>Monitores</li><li>Suportes</li><li>Iluminação</li><li>Organizadores</li>
-          <li>Camisetas</li><li>Livros</li><li>Fones de ouvido</li>
-        </ul>
+        <h2 class="group__title" id="td-cats">o que tem na <strong>loja</strong></h2>
+        <ul class="chips"><li>Teclados</li><li>Mouses</li><li>Mousepads</li><li>Headsets</li><li>Microfones</li><li>Monitores</li><li>Suportes</li><li>Iluminação</li><li>Organizadores</li><li>Camisetas</li><li>Livros</li><li>Fones de ouvido</li></ul>
+      </section>
+
+      <section class="group palco" aria-labelledby="td-video">
+        <h2 class="group__title" id="td-video">conheça a <strong>top dev</strong></h2>
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/DAR8gxtFcIE?rel=0" title="Conheça a Top Dev" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
       </section>
 
       <section class="group" aria-labelledby="td-how">
-        <h2 class="group__title" id="td-how">Como a Top Dev escolhe os produtos</h2>
+        <h2 class="group__title" id="td-how">como a gente <strong>escolhe</strong></h2>
         <div class="pillars">
-          <article class="pillar">
-            <span class="pillar__n" aria-hidden="true">01</span>
-            <h3>Uso real</h3>
-            <p>Cada item é escolhido pela utilidade e pela adequação ao que a pessoa faz de verdade: programar, jogar, estudar ou montar o setup.</p>
-          </article>
-          <article class="pillar">
-            <span class="pillar__n" aria-hidden="true">02</span>
-            <h3>Qualidade e valor</h3>
-            <p>Qualidade, especificações e custo-benefício são avaliados antes de um produto entrar na loja.</p>
-          </article>
-          <article class="pillar">
-            <span class="pillar__n" aria-hidden="true">03</span>
-            <h3>Informação clara</h3>
-            <p>Descrições com dados técnicos conferidos e atendimento direto, respeitoso e honesto.</p>
-          </article>
+          <article class="pillar"><span class="pillar__n" aria-hidden="true">01</span><h3>Uso real</h3><p>Cada item é escolhido pela utilidade e pela adequação ao que a pessoa faz de verdade: programar, jogar, estudar ou montar o setup.</p></article>
+          <article class="pillar"><span class="pillar__n" aria-hidden="true">02</span><h3>Qualidade e valor</h3><p>Qualidade, especificações e custo-benefício são avaliados antes de um produto entrar na loja.</p></article>
+          <article class="pillar"><span class="pillar__n" aria-hidden="true">03</span><h3>Informação clara</h3><p>Descrições com dados técnicos conferidos e atendimento direto, respeitoso e honesto.</p></article>
         </div>
       </section>
     </section>
@@ -393,6 +334,6 @@
     </p>
   </noscript>
 
-  <script src="./JS/app.js"></script>
+  <script src="./JS/app.js?v=2"></script>
 </body>
 </html>

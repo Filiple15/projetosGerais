@@ -826,3 +826,29 @@ h1,h2,h3{letter-spacing:-.035em}
 @keyframes tinta{from{-webkit-mask-size:0;mask-size:0;-webkit-mask-position:100% 0;mask-position:100% 0}to{-webkit-mask-size:600vmax;mask-size:600vmax;-webkit-mask-position:center;mask-position:center}}
 html[data-theme] .home .feature{background:var(--text);color:var(--bg);border-color:transparent}
 html[data-theme] .home .feature .btn,html[data-theme] .home .feature__cta{background:var(--bg);color:var(--text);padding:10px 18px;border-radius:12px;align-self:flex-start}
+
+/* Top Dev */
+.verde{color:#0a7f49}
+[data-theme="dark"] .verde{color:#2be08f}
+.profile__photo--logo{background:#fff;object-fit:cover}
+.td-frase{font-size:clamp(20px,4vw,28px);font-weight:300;letter-spacing:-.025em}
+.td-frase strong{display:inline-block;font-weight:900;animation:entra .5s var(--ease)}
+.td-acoes{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:6px}
+.td-acoes .btn{min-height:48px;padding:12px 22px;border-radius:12px;display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600}
+.td-acoes .btn--primary{background:var(--text);color:var(--bg)}
+.td-acoes .btn--ghost{background:var(--surface);color:var(--text);border:1px solid var(--line)}
+#view-topdev .group{margin-top:64px}
+#view-topdev .group__title{font-size:clamp(34px,6vw,52px);font-weight:300;text-transform:none;letter-spacing:-.035em;color:var(--text);line-height:1.05;margin-bottom:18px}
+#view-topdev .group__title strong{font-weight:900}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+#view-topdev .card{transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+#view-topdev a.card[href]:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+@media(max-width:600px){.duo .card{flex-direction:column;align-items:flex-start;position:relative;min-width:0}.duo .card>svg{position:absolute;top:14px;right:14px}}
+html[data-theme] #view-topdev .palco{--t:var(--text);--f:var(--bg);background:var(--t);color:var(--f);border-radius:28px;padding:28px 18px}
+html[data-theme] #view-topdev .palco .group__title{color:var(--f)}
+.video{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
+.video iframe{width:100%;height:100%;border:0;display:block}
+.surge{opacity:0;transform:translateY(26px);filter:blur(8px);transition:opacity .7s var(--ease),transform .7s var(--ease),filter .7s var(--ease)}
+.surge.visto{opacity:1;transform:none;filter:none}
+@keyframes entra{from{opacity:0;transform:translateY(.5em);filter:blur(8px)}}
+@media(prefers-reduced-motion:reduce){.surge{opacity:1;transform:none;filter:none;transition:none}.td-frase strong{animation:none}}
