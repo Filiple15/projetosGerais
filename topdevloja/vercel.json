@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/(.*)", "destination": "https://flsantos017.vercel.app/#/topdev", "permanent": false }
+  ]
+}
